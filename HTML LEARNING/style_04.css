@@ -1,0 +1,33 @@
+.profile-card{
+    background-color:  navy;
+    font-family: arial, sans-serif;
+    padding: 30px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px orange;
+    color: white;
+    border: 2px solid green;
+}
+body{
+    display: flex;
+    min-height: 100vh;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    background-color:cyan;
+    margin-top : 20px;
+    border-radius: 20px;
+    padding: 10px;
+    color: violet;
+    width: 100px;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: aqua;
+    cursor: pointer;
+   
+
+
+}
