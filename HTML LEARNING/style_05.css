@@ -1,0 +1,26 @@
+.container{
+    height: 400px;
+    width: 300px;
+    display:flex;
+    flex-wrap:wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  
+
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color:lightblue;
+    text-align:center;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+   
+    
+
+    
+    
+    
+}
