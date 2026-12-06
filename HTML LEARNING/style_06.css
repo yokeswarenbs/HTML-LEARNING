@@ -1,0 +1,37 @@
+body{
+   background-color: aqua;
+
+
+}
+table{
+    border: 10px solid red;
+    padding: 5px;
+}
+tr{
+    background-color: green;
+    font-family:arial;
+    text-align: center
+}
+.parent{
+    position : relative;
+    height: 300px;
+    border: 20px solid yellow;
+}
+.container1{
+    background-color:violet;
+    position: sticky;
+    top:0px;
+    right:20px;
+    z-index:3;
+
+}
+.container2{
+    background-color:brown;
+    position: relative;
+    top: 40px;
+    z-index:2;
+}
+.container3{
+    background-color:lightgray;
+    z-index:1;
+}
