@@ -1,0 +1,44 @@
+body{
+    background-color: navy;
+}
+h1{
+    color:white;
+    font-size: 36px;
+    text-align: center;
+}
+p{
+    color:lightgrey;
+    font-size: 18px;
+    font-family: arial, sans-serif;
+}
+.section-class{
+    color: orange;
+    font-size: 26px;
+}
+section{
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid white;
+}
+
+.highlight{
+    color:cyan;
+    font-weight:bold;
+}
+#main-heading{
+    color:cyan;
+    border-bottom: 2px solid white;
+}
+button{
+    background-color:cyan;
+    color:navy;
+    border-radius: 8px;
+    border: none;
+    padding:10px 20px;
+}
+button:hover{
+    background-color:white;
+    color:grey;
+    cursor:pointer;
+
+}
